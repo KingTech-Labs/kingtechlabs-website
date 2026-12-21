@@ -101,14 +101,6 @@
       padding: 5px 12px;
       margin-bottom: 24px;
     }
-    .hero-cissp {
-      display: block;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      color: var(--silver);
-      margin-bottom: 20px;
-    }
     .hero h1 {
       font-size: clamp(36px, 6vw, 64px);
       font-weight: 800;
@@ -160,6 +152,9 @@
       letter-spacing: -0.5px;
       margin-bottom: 8px;
     }
+    #games .section-label,
+    #games .section-title { text-align: center; }
+    #games .section-title { margin-bottom: 40px; }
     .section-sub {
       font-size: 15px;
       color: var(--muted);
@@ -300,33 +295,6 @@
       font-size: 24px;
       margin-bottom: 12px;
     }
-    .cissp-block {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-      margin-top: 40px;
-      padding: 32px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--card);
-    }
-    .cissp-logo {
-      width: 140px;
-      height: 140px;
-      object-fit: contain;
-      border-radius: 8px;
-      flex-shrink: 0;
-    }
-    .cissp-text .about-title {
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
-    @media (max-width: 520px) {
-      .cissp-block {
-        flex-direction: column;
-        text-align: center;
-      }
-    }
     .about-title {
       font-size: 15px;
       font-weight: 700;
@@ -438,8 +406,8 @@
   <div class="hero">
     <img src="assets/kingtechlabs-logo.png" alt="KingTech Labs" class="hero-logo" />
     <div class="hero-eyebrow">★ Veteran-Owned &amp; Operated <span style="font-size:28px;line-height:1">🇺🇸</span></div>
-    <h1>Power by default.<br /><span>Security by design.</span></h1>
-    <p class="hero-sub">We build powerful, well-crafted games with security baked in.</p>
+    <h1>Small studio.<br /><span>Big worlds.</span></h1>
+    <p class="hero-sub">We build deep, detailed games with worlds worth getting lost in.</p>
     <a href="#games" class="hero-cta">
       View Our Games
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
@@ -483,31 +451,23 @@
   <section id="about">
     <div class="section-label">About</div>
     <div class="section-title">Who we are</div>
-    <p class="section-sub">KingTech Labs is a veteran-owned &amp; operated game development studio focused on building powerful, well-crafted games with security baked in.</p>
+    <p class="section-sub">KingTech Labs is a veteran-owned &amp; operated game development studio crafting beautiful, detailed worlds built to last.</p>
 
     <div class="about-grid">
       <div class="about-card">
-        <div class="about-icon">🔒</div>
-        <div class="about-title">Built-In Security</div>
-        <p class="about-desc">We use encrypted connections and industry-standard security practices to protect your data. Every app we ship is built with the same rigor you'd expect from an enterprise product, by a CISSP-certified founder.</p>
+        <div class="about-icon">🛠️</div>
+        <div class="about-title">Craft Over Content</div>
+        <p class="about-desc">We'd rather build one world in depth than ten in a hurry. Every system, sound and detail is made with care, and nothing ships until it feels right.</p>
       </div>
       <div class="about-card">
-        <div class="about-icon">📚</div>
-        <div class="about-title">Education First</div>
-        <p class="about-desc">We believe great tools come with great context. We don't just ship features, we help you understand what you're doing and why.</p>
+        <div class="about-icon">🎮</div>
+        <div class="about-title">Player First</div>
+        <p class="about-desc">We build the games we want to play. Systems run deep but stay readable, so when things go wrong, you can see why and do better next time.</p>
       </div>
       <div class="about-card">
         <div class="about-icon">⚡</div>
-        <div class="about-title">Indie &amp; Innovative</div>
-        <p class="about-desc">We create apps across diverse genres, with a focus on what truly matters to us. Currently, we're developing a cutting-edge finance app and an immersive RPG game, constantly innovating and refining based on direct feedback to deliver impactful experiences.</p>
-      </div>
-    </div>
-
-    <div class="cissp-block">
-      <img src="assets/cissp.jpg" alt="CISSP Certified" class="cissp-logo" />
-      <div class="cissp-text">
-        <div class="about-title">CISSP<sup style="font-size: 0.75em;">®</sup> Certified</div>
-        <p class="about-desc">Founder &amp; CEO Michael Silva holds the Certified Information Systems Security Professional (CISSP) credential, a globally recognized standard in cybersecurity expertise. Security isn't an afterthought, it's built in from the start.</p>
+        <div class="about-title">Indie &amp; Independent</div>
+        <p class="about-desc">No publisher and no shortcuts. We're a small studio that listens to players and refines every build based on direct feedback.</p>
       </div>
     </div>
   </section>
