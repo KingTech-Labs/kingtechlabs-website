@@ -1,26 +1,30 @@
 # CLAUDE.md
 
-## Last Session (2026-04-24 copy-veteran-hyphen-and-android-positioning)
+## Last Session (2026-12-20 pivot-to-total-collapse)
 
-**Working on:** Tightening positioning copy: hyphenating "Veteran-Owned" as a compound modifier and broadening studio/product copy from iOS-only to "iOS and Android" ahead of FreedomFi's Android launch
+**Working on:** Repositioning the site from an iOS/Android app studio to a game studio, retiring FreedomFi and Legends of Ashwynd and launching Total Collapse (PC, Steam)
 
 **Completed:**
-- `index.html`: hero eyebrow `Veteran Owned & Operated` → `Veteran-Owned & Operated` (line 440); About copy `veteran owned & operated` → `veteran-owned & operated` (line 540)
-- `index.html`: meta description `Independent iOS apps` → `Independent iOS and Android apps` (line 6); hero sub `iOS apps` → `iOS and Android apps` (line 442); About `iOS studio` → `iOS and Android studio` (line 540)
-- `terms/freedomfi.html`: third-party service outages list now includes Google Play Store and Android Keystore (line 194); compatibility clause now reads "iOS or Android" (line 196)
-- Logged the remaining pre-Android-launch FreedomFi terms sweep (lines 142, 144–146, 149, 170, 173, 183–187, 191, 228, 237) as a TODO under "Pending / Next Up" in `~/claudecode/FreedomFi/CLAUDE.md` so it surfaces in the right repo
-- `index.html`: bumped `.hero-sub` `max-width` from 600px to 740px (line 124) so the new "iOS and Android apps" tagline fits on one line on desktop instead of wrapping
+- Removed FreedomFi and Ashwynd cards, the Education section, `games/ashwynd/`, all four privacy/terms pages, their icons, `assets/ashwynd/`, and the CISSP card plus `assets/cissp.jpg`
+- Added Total Collapse homepage card (icon, ember `#f28c38` accent, orange "Reclaim. Repair. Rebuild." motto, In Development badge, Coming Soon to Steam placeholder) that links to its page with an orange border and glow on hover
+- Built `/games/totalcollapse` landing page: cover art hero, setting timeline, six gameplay cards, colony paths and government, closing banner, og:image
+- New homepage copy: hero "Small studio. Big worlds." with sub "We build deep, detailed games with worlds worth getting lost in."; Who we are line; About cards Craft Over Content, Player First, Indie & Independent
+- Section renamed Our Games / What we're building, centered with 40px space above the card; nav is now Games, About, Contact
+- Calmed the hero: logo 280px to 190px, veteran badge as outline pill with small flag, outline View Our Games button
 
 **Key decisions:**
-- Did NOT touch the Ashwynd page's "iOS Beta / TestFlight" references because Ashwynd's beta is genuinely iOS-only; broadening that copy would be inaccurate
-- Did NOT touch `privacy/freedomfi.html:131` biometric clause since it already covers Face ID / Touch ID / Android fingerprint
-- Did NOT do the full FreedomFi terms Apple→multi-platform sweep here. Apple's required EULA boilerplate (sections 142, 144–146, 237) must stay but be scoped to "App Store distribution" with parallel Google Play language; that's lawyer-review work, not a copy tweak. Logged in FreedomFi CLAUDE.md instead
-- "Veteran-Owned" hyphen is the compound-modifier form (correct grammar before a noun); does not violate the global no-hyphen-as-pause rule
+- Deleted old legal pages outright because neither app is on TestFlight anymore
+- No redirects for old URLs: nothing on the site links to them and King chose to let them 404
+- Total Collapse page copy comes from the game repo's `docs/game_design.md` (planned features; page is labeled In Development)
+- Homepage card uses a stretched title link (`.has-page` / `.card-link`) instead of onclick, so a future live Steam link can sit inside the card without nesting anchors
+- Hero sub reads "games" rather than "game development" because "well-crafted game development" read awkwardly
+- Cover art served as JPEG q50 (~420KB) from a 3.4MB PNG; title lettering still sharp
 
 **Pending:**
-- Pre-Android-launch legal copy sweep on `terms/freedomfi.html` (full detail logged in `~/claudecode/FreedomFi/CLAUDE.md` Pending section)
+- When the Steam store page is live, switch the three Coming Soon to Steam placeholders (homepage card plus two on the game page) to Wishlist on Steam links; comments next to each explain how
+- Optional: add a screenshot gallery to the Total Collapse page once King has shots he likes
 
-**Last commit:** `4c5be35` Widen hero sub max-width to keep tagline on one line
+**Last commit:** `0e97002` Calm the homepage hero
 
 ---
 
