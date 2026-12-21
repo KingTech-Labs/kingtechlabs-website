@@ -48,9 +48,11 @@ Everything lives in `index.html`:
 - The site is fully self-contained
 
 **Supporting files:**
-- `assets/` -logo, favicons, CISSP badge, game icons (`totalcollapse-icon.png`, 512px)
+- `assets/` -logo, favicons, game icons (`totalcollapse-icon.png`, 512px)
+- `assets/totalcollapse/cover.jpg` -Total Collapse key art (JPEG q50, ~420KB; source PNG is 3.4MB)
+- `games/totalcollapse/index.html` -Total Collapse landing page (`/games/totalcollapse`), copy drawn from the game repo's `docs/game_design.md`
 
-The Total Collapse card's Steam button is a disabled placeholder. When the store page is live, follow the HTML comment above it in `index.html` to turn it into a "Wishlist on Steam" link.
+Homepage game cards with a landing page use the `has-page` class: the title is a `.card-link` whose `::after` stretches over the whole card, and hover shows a solid border plus glow in the card's `--app-accent`. Steam buttons (homepage card and both on the game page) are disabled placeholders; HTML/CSS comments next to them explain how to switch to a live "Wishlist on Steam" link.
 
 ## Design System
 
