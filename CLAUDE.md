@@ -28,7 +28,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-KingTech Labs is a veteran-owned indie iOS studio. This is a **static single-page marketing website** -no build tools, no frameworks, no dependencies.
+KingTech Labs is a veteran-owned indie game development studio. Current focus: Total Collapse (PC, Steam). FreedomFi and Legends of Ashwynd were retired from the site on 2026-12-20. This is a **static single-page marketing website** -no build tools, no frameworks, no dependencies.
 
 ## Development
 
@@ -48,20 +48,16 @@ Everything lives in `index.html`:
 - The site is fully self-contained
 
 **Supporting files:**
-- `assets/` -logo, app icons, favicons
-- `assets/ashwynd/` -splash art, hero portraits, faction crests, region landscapes
-- `games/ashwynd/index.html` -dedicated Ashwynd landing page
-- `privacy/freedomfi.html` -standalone privacy policy page for FreedomFi
-- `privacy/legendsofashwynd.html` -standalone privacy policy page for Legends of Ashwynd
-- `terms/freedomfi.html` -standalone terms of service page for FreedomFi
-- `terms/legendsofashwynd.html` -standalone terms of service page for Legends of Ashwynd
+- `assets/` -logo, favicons, CISSP badge, game icons (`totalcollapse-icon.png`, 512px)
+
+The Total Collapse card's Steam button is a disabled placeholder. When the store page is live, follow the HTML comment above it in `index.html` to turn it into a "Wishlist on Steam" link.
 
 ## Design System
 
 CSS variables defined at the top of the `<style>` block:
 - Gold `#edc084` -primary brand color (matches the crowned-lion logo)
 - Silver `#B8BEC8` -secondary
-- Cyan `#0af7eb` -FreedomFi accent
+- Ember orange `#f28c38` -Total Collapse card accent (from the icon's lit window)
 - Background: black `#000000`, cards: `#111111`
 
 Glass-morphism navbar uses `backdrop-filter: blur`.

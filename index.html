@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="KingTech Labs - Independent iOS and Android apps built with purpose." />
+  <meta name="description" content="KingTech Labs - Independent game development built with purpose." />
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon-180.png" />
   <title>KingTech Labs</title>
@@ -173,7 +173,8 @@
     /* ── APP CARDS ── */
     .apps-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(320px, 440px));
+      justify-content: center;
       gap: 20px;
     }
     .app-card {
@@ -426,8 +427,7 @@
     <div class="nav-inner">
       <a href="#" class="nav-logo"><span>King</span>Tech Labs</a>
       <ul class="nav-links">
-        <li><a href="#apps">Apps</a></li>
-        <li><a href="#education">Education</a></li>
+        <li><a href="#games">Games</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -439,95 +439,41 @@
     <img src="assets/kingtechlabs-logo.png" alt="KingTech Labs" class="hero-logo" />
     <div class="hero-eyebrow">★ Veteran-Owned &amp; Operated <span style="font-size:28px;line-height:1">🇺🇸</span></div>
     <h1>Power by default.<br /><span>Security by design.</span></h1>
-    <p class="hero-sub">We build powerful, well-crafted iOS and Android apps with security baked in.</p>
-    <a href="#apps" class="hero-cta">
-      View Our Apps
+    <p class="hero-sub">We build powerful, well-crafted games with security baked in.</p>
+    <a href="#games" class="hero-cta">
+      View Our Games
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
     </a>
   </div>
 
   <hr class="divider" />
 
-  <!-- APPS -->
-  <section id="apps">
-    <div class="section-label">Our Apps</div>
-    <div class="section-title">What we've built</div>
+  <!-- GAMES -->
+  <section id="games">
+    <div class="section-label">Our Games</div>
+    <div class="section-title">What we're building</div>
     <div class="apps-grid">
 
-      <!-- FreedomFi -->
-      <div class="app-card" style="--app-accent: #0af7eb; --app-accent-dim: rgba(10,247,235,0.1); --app-accent-border: rgba(10,247,235,0.25);">
+      <!-- Total Collapse -->
+      <div class="app-card" style="--app-accent: #f28c38; --app-accent-dim: rgba(242,140,56,0.1); --app-accent-border: rgba(242,140,56,0.3);">
         <div class="app-card-header">
-          <div class="app-icon" style="background: var(--app-accent-dim); border-color: var(--app-accent-border);"><img src="assets/freedomfi-icon.png" alt="FreedomFi" /></div>
+          <div class="app-icon" style="background: var(--app-accent-dim); border-color: var(--app-accent-border);"><img src="assets/totalcollapse-icon.png" alt="Total Collapse" /></div>
           <div>
-            <div class="app-name">FreedomFi</div>
-            <div class="app-category">Personal Finance</div>
+            <div class="app-name">Total Collapse</div>
+            <div class="app-category">Colony Survival Sim · PC</div>
           </div>
         </div>
-        <p class="app-desc">Take control of your finances with budgeting, expense tracking, debt payoff, savings goals, and net worth. Link your bank accounts to automatically import transactions, or enter them manually. Financial education built in.</p>
+        <p class="app-desc">The old world has collapsed. Lead a handful of survivors through the ruins, build a colony, recruit, research, trade and fight. Shape it into a trading federation, a military empire, or an isolated community. Every survivor is a person with needs, opinions and a breaking point. Reclaim. Repair. Rebuild.</p>
         <div class="app-footer" style="justify-content: center; flex-direction: column; align-items: center; gap: 10px;">
-          <span class="badge" style="background: var(--app-accent-dim); border: 1px solid var(--app-accent-border); color: var(--app-accent);">Beta</span>
-          <a href="https://testflight.apple.com/join/3tcNfPKx" target="_blank" rel="noopener" class="app-link" style="color: var(--app-accent);">
-            Join TestFlight
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </div>
-        <div style="margin-top: 12px; display: flex; gap: 16px; justify-content: center;">
-          <a href="/privacy/freedomfi" style="font-size: 12px; color: #8892a4; text-decoration: none;" onmouseover="this.style.color='#e2e8f0'" onmouseout="this.style.color='#8892a4'">Privacy Policy</a>
-          <a href="/terms/freedomfi" style="font-size: 12px; color: #8892a4; text-decoration: none;" onmouseover="this.style.color='#e2e8f0'" onmouseout="this.style.color='#8892a4'">Terms of Service</a>
+          <span class="badge" style="background: var(--app-accent-dim); border: 1px solid var(--app-accent-border); color: var(--app-accent);">In Development</span>
+          <!-- When the Steam store page is live: change this span to <a href="STEAM_URL" target="_blank" rel="noopener" class="app-link" style="color: var(--app-accent);">, drop the opacity/cursor styles, and change the text to "Wishlist on Steam" -->
+          <span class="app-link" style="color: var(--muted); cursor: default; opacity: 0.7;" aria-disabled="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
+            Coming Soon to Steam
+          </span>
         </div>
       </div>
 
-      <!-- Legends of Ashwynd -->
-      <div class="app-card" style="--app-accent: #edc084; --app-accent-dim: rgba(237,192,132,0.1); --app-accent-border: rgba(237,192,132,0.3); cursor: pointer;" onclick="window.location='/games/ashwynd'">
-        <div class="app-card-header">
-          <div class="app-icon" style="background: var(--app-accent-dim); border-color: var(--app-accent-border);"><img src="assets/legends-of-ashwynd-icon.png" alt="Legends of Ashwynd" /></div>
-          <div>
-            <div class="app-name">Legends of Ashwynd</div>
-            <div class="app-category">Dark Fantasy RPG</div>
-          </div>
-        </div>
-        <p class="app-desc">Rule a kingdom, recruit heroes, and send them on quests through dangerous lands filled with monsters, riddles, and political intrigue. Every choice has consequences. Five factions track your reputation across the entire playthrough, and the alliances you build shape the story all the way to its end. Malachar the Undying waits in his Citadel. Whether Ashwynd survives depends on how you get there.</p>
-        <div class="app-footer" style="justify-content: center; flex-direction: column; align-items: center; gap: 10px;">
-          <span class="badge" style="background: var(--app-accent-dim); border: 1px solid var(--app-accent-border); color: var(--app-accent);">Beta</span>
-          <a href="https://testflight.apple.com/join/shnpM3R9" target="_blank" rel="noopener" class="app-link" style="color: var(--app-accent);" onclick="event.stopPropagation();">
-            Join TestFlight
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-          </a>
-        </div>
-        <div style="margin-top: 12px; display: flex; gap: 16px; justify-content: center;">
-          <a href="privacy/legendsofashwynd.html" style="font-size: 12px; color: #8892a4; text-decoration: none;" onmouseover="this.style.color='#e2e8f0'" onmouseout="this.style.color='#8892a4'" onclick="event.stopPropagation();">Privacy Policy</a>
-          <a href="terms/legendsofashwynd.html" style="font-size: 12px; color: #8892a4; text-decoration: none;" onmouseover="this.style.color='#e2e8f0'" onmouseout="this.style.color='#8892a4'" onclick="event.stopPropagation();">Terms of Service</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <hr class="divider" />
-
-  <!-- EDUCATION -->
-  <section id="education">
-    <div class="section-label">Education</div>
-    <div class="section-title">We build tools that teach.</div>
-    <p class="section-sub">Knowledge is part of the product.</p>
-    <p class="section-sub" style="margin-top: -32px; margin-bottom: 48px;">Here's some of what's built into <strong style="color: #0af7eb;">FreedomFi</strong>:</p>
-
-    <div class="about-grid">
-      <div class="about-card">
-        <div class="about-icon">🗺️</div>
-        <div class="about-title">Financial Roadmap</div>
-        <p class="about-desc">A step-by-step guide to prioritizing your money: from building an emergency fund to maxing out retirement accounts. Built into FreedomFi, free for all users.</p>
-      </div>
-      <div class="about-card">
-        <div class="about-icon">⚖️</div>
-        <div class="about-title">Debt Strategies</div>
-        <p class="about-desc">Understand the Avalanche and Snowball payoff methods. FreedomFi explains both and lets you model which saves you the most money over time.</p>
-      </div>
-      <div class="about-card">
-        <div class="about-icon">📊</div>
-        <div class="about-title">Budgeting Frameworks</div>
-        <p class="about-desc">Learn the 50/30/20 rule, zero-based budgeting, and more. Our apps put financial education in context, right where you need it.</p>
-      </div>
     </div>
   </section>
 
@@ -537,7 +483,7 @@
   <section id="about">
     <div class="section-label">About</div>
     <div class="section-title">Who we are</div>
-    <p class="section-sub">KingTech Labs is a veteran-owned &amp; operated iOS and Android studio focused on building powerful, well-crafted apps with security baked in.</p>
+    <p class="section-sub">KingTech Labs is a veteran-owned &amp; operated game development studio focused on building powerful, well-crafted games with security baked in.</p>
 
     <div class="about-grid">
       <div class="about-card">
