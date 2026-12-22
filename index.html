@@ -340,6 +340,15 @@
     }
     .contact-email:hover { color: var(--gold); border-color: var(--gold); }
     .contact-note { font-size: 14px; color: var(--muted); }
+    .social-links { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 32px; }
+    .social-links a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 3px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .social-links a:hover { color: var(--gold); border-color: var(--gold); }
 
     /* ── SIGN-OFF LOGO ── */
     .signoff {
@@ -363,7 +372,7 @@
       font-size: 13px;
       color: var(--muted);
     }
-    .footer-links { display: flex; gap: 24px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 12px 24px; }
     .footer-links a { text-decoration: none; transition: color 0.2s; }
     .footer-links a:hover { color: var(--ink); }
 
@@ -463,7 +472,7 @@
         <h2>Who we are</h2>
         <span class="label">About</span>
       </div>
-      <p class="studio-intro">KingTech Labs is a veteran-owned &amp; operated game development studio crafting beautiful, detailed worlds built to last.</p>
+      <p class="studio-intro">KingTech Labs is a veteran-owned and operated game development studio driven by creativity, craftsmanship, and a passion for creating unforgettable gaming experiences.</p>
       <div class="values">
         <div class="value">
           <h4>Craft Over Content</h4>
@@ -491,6 +500,11 @@
       <p class="contact-sub">Feedback, support, or a business inquiry, we're listening.</p>
       <a href="mailto:support@kingtechlabs.com" class="contact-email">support@kingtechlabs.com</a>
       <p class="contact-note">We read every email and typically respond within 24 hours.</p>
+      <div class="social-links">
+        <a href="https://www.youtube.com/@playtotalcollapse" target="_blank" rel="me noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@playtotalcollapse" target="_blank" rel="me noopener">TikTok</a>
+        <a href="https://www.instagram.com/playtotalcollapse/" target="_blank" rel="me noopener">Instagram</a>
+      </div>
     </div>
   </section>
 
@@ -504,6 +518,9 @@
       <span>&copy; 2026 KingTech Labs. All rights reserved.</span>
       <div class="footer-links">
         <a href="/games/totalcollapse">Total Collapse</a>
+        <a href="https://www.youtube.com/@playtotalcollapse" target="_blank" rel="me noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@playtotalcollapse" target="_blank" rel="me noopener">TikTok</a>
+        <a href="https://www.instagram.com/playtotalcollapse/" target="_blank" rel="me noopener">Instagram</a>
         <a href="mailto:support@kingtechlabs.com">Support</a>
       </div>
     </div>
