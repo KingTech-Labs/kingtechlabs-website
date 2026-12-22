@@ -1,30 +1,27 @@
 # CLAUDE.md
 
-## Last Session (2026-12-22 socials-copy-wishlist)
+## Last Session (2026-12-22 legal-and-faq-planning)
 
-**Working on:** Adding social links, rewriting the studio copy and turning the Steam placeholders into wishlist buttons
+**Working on:** Deciding whether Total Collapse and the site need legal pages and a help center (planning only, no site changes)
 
 **Completed:**
-- YouTube, TikTok and Instagram links (`playtotalcollapse`) in the homepage contact section (logo plus name) and in both footers (text only)
-- New copy from King for the homepage introduction, Who we are, Player First, and Indie & Independent
-- Valve's Steam logo with wordmark in the homepage hero label and Platform line, replacing "PC"
-- "Wishlist on Steam" outlined buttons (one on the homepage, two on the game page) that change to "Coming Soon" when clicked
+- Checked the game code: no networking, analytics or Steam code; saves, blueprints and settings stay on the player's computer
+- Drafted a privacy policy and saved it with the FAQ and support plan in Claude's project memory (`privacy-policy-plan.md`)
 
 **Key decisions:**
-- Social accounts are the game's, but they sit in the studio contact section because Total Collapse is the only current game
-- Social logos are single color and inline SVG; the footer stays text only so it keeps quiet
-- Steam wordmark comes from the Steam store header; King tried the orange and full-color icons first and preferred the version with the word
-- No Steam logo in the game page label: Steam is already mentioned twice on the right and King found it repetitive
-- Wishlist buttons are outlined with no fill; King found the solid cream version stood out too much
-- Craft Over Content keeps its original text; King says it is perfect as is
+- Privacy policy recommended before launch at `/privacy`, linked in both footers; King wants to build it later
+- Custom EULA is optional and would go through Steam, not the site; no terms of service unless accounts, multiplayer, a forum or direct sales are added
+- No help center: a short FAQ on the game page once Steam is live, then Steam Discussions for support at launch
 
 **Pending:**
-- When the Steam store page is live, turn the three wishlist buttons into real links and delete the "Coming Soon" script on both pages; the CSS comment above `.wishlist` explains how
+- Before launch or outside playtesters: build the privacy page from the saved draft; first settle where bug reports go (game task T-199), how long emails are kept, the contact email, and whether Cloudflare Web Analytics is off
+- Check Steamworks for its developer privacy policy and EULA rules; the doc pages read this session did not cover them
+- When the Steam store page is live, turn the three wishlist buttons into real links and delete the "Coming Soon" script on both pages (the CSS comment above `.wishlist` explains how), and add the short FAQ to the game page
 - When a trailer exists, replace the homepage game-row image with a muted 10 to 20s loop (16:9 slot, cover art as poster) plus a "Watch the trailer" link to YouTube or Steam
 - Optional: remove the redundant right-side "About" and "Contact" labels on the homepage section heads (offered, not decided)
 - Optional: add a screenshot gallery to the Total Collapse page once King has shots he likes
 
-**Last commit:** `772ba8e` Restyle the wishlist buttons as outlines
+**Last commit:** `78632ec` Clear finished items from the CLAUDE.md pending list
 
 ---
 
