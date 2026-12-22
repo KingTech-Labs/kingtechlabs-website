@@ -36,7 +36,7 @@
     }
 
     a { color: inherit; }
-    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
     img { display: block; max-width: 100%; }
 
     .wrap {
@@ -279,13 +279,33 @@
       flex-wrap: wrap;
       gap: 28px;
     }
-    /* When the Steam page is live: make this an <a href="STEAM_URL" target="_blank" rel="noopener"> with class "text-link" and the text "Wishlist on Steam". */
-    .steam-soon {
+    /* Wishlist button. Until the store page is live, clicking it shows "Coming Soon"
+       (script at the end of the page). To go live: change each
+       <button type="button" class="wishlist"> to
+       <a class="wishlist" href="STEAM_URL" target="_blank" rel="noopener">
+       (and its closing tag), then delete the script. */
+    .wishlist {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      font-size: 14px;
-      color: var(--muted);
+      justify-content: center;
+      gap: 12px;
+      min-width: 236px;
+      padding: 14px 24px;
+      font: 600 16px/1.25 var(--sans);
+      color: var(--bg);
+      background: var(--ink);
+      border: 1px solid var(--ink);
+      border-radius: 2px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+    }
+    .wishlist:hover { background: var(--ember); border-color: var(--ember); }
+    .wishlist.is-soon {
+      color: var(--ink-soft);
+      background: transparent;
+      border-color: var(--line);
+      cursor: default;
     }
 
     /* ── STUDIO VALUES ── */
@@ -460,10 +480,10 @@
           </dl>
           <div class="game-actions">
             <a href="/games/totalcollapse" class="text-link">Explore the game <span aria-hidden="true">&rarr;</span></a>
-            <span class="steam-soon" aria-disabled="true">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
-              Coming Soon to Steam
-            </span>
+            <button type="button" class="wishlist">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.979 0C5.678 0 .511 4.86.022 11.037l6.432 2.658c.545-.371 1.203-.59 1.912-.59.063 0 .125.004.188.006l2.861-4.142V8.91c0-2.495 2.028-4.524 4.524-4.524 2.494 0 4.524 2.031 4.524 4.527s-2.03 4.525-4.524 4.525h-.105l-4.076 2.911c0 .052.004.105.004.159 0 1.875-1.515 3.396-3.39 3.396-1.635 0-3.016-1.173-3.331-2.727L.436 15.27C1.862 20.307 6.486 24 11.979 24c6.627 0 11.999-5.373 11.999-12S18.605 0 11.979 0zM7.54 18.21l-1.473-.61c.262.543.714.999 1.314 1.25 1.297.539 2.793-.076 3.332-1.375.263-.63.264-1.319.005-1.949s-.75-1.121-1.377-1.383c-.624-.26-1.29-.249-1.878-.03l1.523.63c.956.4 1.409 1.5 1.009 2.455-.397.957-1.497 1.41-2.454 1.012H7.54zm11.415-9.303c0-1.662-1.353-3.015-3.015-3.015-1.665 0-3.015 1.353-3.015 3.015 0 1.665 1.35 3.015 3.015 3.015 1.663 0 3.015-1.35 3.015-3.015zm-5.273-.005c0-1.252 1.013-2.266 2.265-2.266 1.249 0 2.266 1.014 2.266 2.266 0 1.251-1.017 2.265-2.266 2.265-1.253 0-2.265-1.014-2.265-2.265z"/></svg>
+              <span aria-live="polite">Wishlist on Steam</span>
+            </button>
           </div>
         </div>
       </article>
@@ -530,6 +550,16 @@
       </div>
     </div>
   </footer>
+
+  <!-- Placeholder until the Steam page is live: clicking a wishlist button shows "Coming Soon" -->
+  <script>
+    document.querySelectorAll('button.wishlist').forEach(function (button) {
+      button.addEventListener('click', function () {
+        button.classList.add('is-soon');
+        button.querySelector('span').textContent = 'Coming Soon';
+      });
+    });
+  </script>
 
 </body>
 </html>
