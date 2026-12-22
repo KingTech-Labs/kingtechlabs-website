@@ -1,32 +1,31 @@
 # CLAUDE.md
 
-## Last Session (2026-12-21 studio-site-redesign)
+## Last Session (2026-12-22 socials-copy-wishlist)
 
-**Working on:** Redesigning the homepage and Total Collapse page in an editorial indie studio style that avoids "AI slop" patterns
+**Working on:** Adding social links, rewriting the studio copy and turning the Steam placeholders into wishlist buttons
 
 **Completed:**
-- Story change: Total Collapse is now set eight years after the collapse (was fifteen) on the game page tagline and timeline
-- New homepage: full-width cover art hero, "We are a small indie studio based in Massachusetts." statement, Supergiant style game row, text-only values, contact email at section-heading size, centered sign-off logo above the footer
-- Total Collapse page restyled to match: same tokens, nav, footer and sign-off logo; four-column era timeline; text-only features and paths; no emoji, cards, pills or glow
-- Gameplay heading is now "Reclaim. Repair. *Rebuild.*" (orange italic Rebuild); closing band heading is "The old world is gone. / What you build next is up to you."
-- Updated the Architecture and Design System sections of this file for the new design
+- YouTube, TikTok and Instagram links (`playtotalcollapse`) in the homepage contact section (logo plus name) and in both footers (text only)
+- New copy from King for the homepage introduction, Who we are, Player First, and Indie & Independent
+- Valve's Steam logo with wordmark in the homepage hero label and Platform line, replacing "PC"
+- "Wishlist on Steam" outlined buttons (one on the homepage, two on the game page) that change to "Coming Soon" when clicked
 
 **Key decisions:**
-- Design modeled on Supergiant, Klei, Mobius, Team Cherry and Ludeon homepages: game art leads, studio line is short and factual, plain text links over buttons
-- Dropped "Small studio. Big worlds." and the old hero sub for the plain Massachusetts line, matching how real studio sites describe themselves
-- Cover art has its title baked in, so no headline sits over it and the game-row crop is zoomed to hide the lettering
-- Large display text (contact email, closing heading) capped at section-heading size; King found 72 to 84px "huge"
-- Tried the logo inside the contact box; King reverted it, logo stays centered above the footer
-- Motto used once per page section only; "Survive. Build. Expand." removed as a slogan-style tell
-- `AGENTS.md` and `.agents/` stay untracked: anything committed is served publicly by Cloudflare Pages
+- Social accounts are the game's, but they sit in the studio contact section because Total Collapse is the only current game
+- Social logos are single color and inline SVG; the footer stays text only so it keeps quiet
+- Steam wordmark comes from the Steam store header; King tried the orange and full-color icons first and preferred the version with the word
+- No Steam logo in the game page label: Steam is already mentioned twice on the right and King found it repetitive
+- Wishlist buttons are outlined with no fill; King found the solid cream version stood out too much
 
 **Pending:**
-- When the Steam store page is live, switch the three Coming Soon to Steam placeholders (homepage game row plus two on the game page) to Wishlist on Steam links; comments next to each explain how
+- When the Steam store page is live, turn the three wishlist buttons into real links and delete the "Coming Soon" script on both pages; the CSS comment above `.wishlist` explains how
+- King to click each social link once to confirm it opens the right account
 - When a trailer exists, replace the homepage game-row image with a muted 10 to 20s loop (16:9 slot, cover art as poster) plus a "Watch the trailer" link to YouTube or Steam
+- Optional: new wording for Craft Over Content, the only value still using its old text
 - Optional: remove the redundant right-side "About" and "Contact" labels on the homepage section heads (offered, not decided)
 - Optional: add a screenshot gallery to the Total Collapse page once King has shots he likes
 
-**Last commit:** `f48efb2` Use the motto for the Gameplay heading, end page on the old world line
+**Last commit:** `772ba8e` Restyle the wishlist buttons as outlines
 
 ---
 
@@ -60,14 +59,14 @@ Everything lives in `index.html`:
 
 **Homepage layout (redesigned 2026-12-21, modeled on Supergiant/Klei style studio sites):**
 1. Sticky nav: lion mark cropped from the full logo via CSS background (`.mark`), serif wordmark, text links Games / Studio / Contact
-2. Hero: full-width cover art fading to the page color, with "Colony survival sim · PC", the motto and an "Explore the game" link at the bottom
-3. Statement: "We are a small indie studio based in Massachusetts." plus a "Veteran-owned & operated" label
+2. Hero: full-width cover art fading to the page color, with "Colony survival sim" and the Steam wordmark, the motto and an "Explore the game" link at the bottom
+3. Statement: "An independent game development studio based in Massachusetts, building immersive worlds and meaningful gameplay experiences." plus a "Veteran-owned & operated" label
 4. Our Games (`#games`): one Supergiant style row per game (art crop, title, motto, description, Genre/Platform/Status list, links). The art crop is zoomed (`height: 140%`, bottom-anchored) to hide the baked-in title. King plans to swap this image for a muted trailer loop with a "Watch the trailer" link once a trailer exists
 5. Who we are (`#studio`): studio line plus three text-only values with gold top rules
-6. Contact (`#contact`): email as a serif link
+6. Contact (`#contact`): email as a serif link, then YouTube, TikTok and Instagram links with inline SVG logos (`.social-links`)
 7. Centered full logo (`.signoff`) above a minimal footer
 
-The Steam links (homepage game row and both on the game page) are disabled placeholders; comments next to them explain how to switch to a live "Wishlist on Steam" link.
+The three wishlist buttons (`.wishlist`, one in the homepage game row and two on the game page) are placeholders. A small inline script at the end of each page changes a clicked button to "Coming Soon". The CSS comment above `.wishlist` explains how to switch them to live Steam links.
 
 **Avoid "AI slop" patterns** (King's explicit requirement): no emoji icon cards, glows, pill badges, gradient blobs, slogan taglines or centered everything. Keep copy plain and factual.
 
