@@ -16,12 +16,11 @@
 - Steam wordmark comes from the Steam store header; King tried the orange and full-color icons first and preferred the version with the word
 - No Steam logo in the game page label: Steam is already mentioned twice on the right and King found it repetitive
 - Wishlist buttons are outlined with no fill; King found the solid cream version stood out too much
+- Craft Over Content keeps its original text; King says it is perfect as is
 
 **Pending:**
 - When the Steam store page is live, turn the three wishlist buttons into real links and delete the "Coming Soon" script on both pages; the CSS comment above `.wishlist` explains how
-- King to click each social link once to confirm it opens the right account
 - When a trailer exists, replace the homepage game-row image with a muted 10 to 20s loop (16:9 slot, cover art as poster) plus a "Watch the trailer" link to YouTube or Steam
-- Optional: new wording for Craft Over Content, the only value still using its old text
 - Optional: remove the redundant right-side "About" and "Contact" labels on the homepage section heads (offered, not decided)
 - Optional: add a screenshot gallery to the Total Collapse page once King has shots he likes
 
