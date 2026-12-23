@@ -1,27 +1,30 @@
 # CLAUDE.md
 
-## Last Session (2026-12-22 legal-and-faq-planning)
+## Last Session (2026-12-23 new-key-art)
 
-**Working on:** Deciding whether Total Collapse and the site need legal pages and a help center (planning only, no site changes)
+**Working on:** Replacing the Total Collapse key art across the site with the new campfire scene
 
 **Completed:**
-- Checked the game code: no networking, analytics or Steam code; saves, blueprints and settings stay on the player's computer
-- Drafted a privacy policy and saved it with the FAQ and support plan in Claude's project memory (`privacy-policy-plan.md`)
+- Both heroes use `cover.webp` (2560x1440); the homepage game row uses `cover-no-text.webp`; the old `cover.jpg` is deleted
+- Game page `og:image` now points to the 1200x630 `link-preview.jpg`
+- Alt text rewritten for the campfire scene on both pages
+- Homepage hero text moved below the art, matching the game page, with a lighter fade
 
 **Key decisions:**
-- Privacy policy recommended before launch at `/privacy`, linked in both footers; King wants to build it later
-- Custom EULA is optional and would go through Steam, not the site; no terms of service unless accounts, multiplayer, a forum or direct sales are added
-- No help center: a short FAQ on the game page once Steam is live, then Steam Discussions for support at launch
+- Hero text sits below the art because the new scene's campfire and dog are in the lower left, where the overlaid text used to go
+- Game row uses the no-text cover, still zoomed to 135% and bottom-anchored, because the unzoomed 4:5 crop was mostly empty sky
+- Link preview uses the JPEG, not WebP, since some link preview scrapers don't read WebP
 
 **Pending:**
 - Before launch or outside playtesters: build the privacy page from the saved draft; first settle where bug reports go (game task T-199), how long emails are kept, the contact email, and whether Cloudflare Web Analytics is off
-- Check Steamworks for its developer privacy policy and EULA rules; the doc pages read this session did not cover them
+- Check Steamworks for its developer privacy policy and EULA rules; the doc pages read last session did not cover them
 - When the Steam store page is live, turn the three wishlist buttons into real links and delete the "Coming Soon" script on both pages (the CSS comment above `.wishlist` explains how), and add the short FAQ to the game page
-- When a trailer exists, replace the homepage game-row image with a muted 10 to 20s loop (16:9 slot, cover art as poster) plus a "Watch the trailer" link to YouTube or Steam
+- When a trailer exists, replace the homepage game-row image with a muted 10 to 20s loop (16:9 slot, no-text cover as poster) plus a "Watch the trailer" link to YouTube or Steam
+- Untracked `AGENTS.md` and `.agents/` (not from Claude) are uncommitted; `AGENTS.md` still mentions the old `cover.jpg`
 - Optional: remove the redundant right-side "About" and "Contact" labels on the homepage section heads (offered, not decided)
 - Optional: add a screenshot gallery to the Total Collapse page once King has shots he likes
 
-**Last commit:** `78632ec` Clear finished items from the CLAUDE.md pending list
+**Last commit:** `f422206` Use the new Total Collapse campfire key art across the site
 
 ---
 
