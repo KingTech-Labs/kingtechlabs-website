@@ -50,14 +50,17 @@ Everything lives in `index.html`:
 
 **Supporting files:**
 - `assets/` -logo, favicons, game icons (`totalcollapse-icon.png`, 512px)
-- `assets/totalcollapse/cover.jpg` -Total Collapse key art (JPEG q50, ~420KB; source PNG is 3.4MB). The title and "IN DEVELOPMENT" are baked into the top of the image, so never overlay a headline there
+- `assets/totalcollapse/cover.webp` -Total Collapse key art (2560x1440, ~360KB), used in both heroes. The title and "IN DEVELOPMENT" are baked into the top of the image, so never overlay a headline there
+- `assets/totalcollapse/cover-no-text.webp` -same art without the title, used in the homepage game row
+- `assets/totalcollapse/link-preview.jpg` -1200x630 social preview (`og:image` on the game page)
+- Source files for all three live in `~/Pictures/TOTAL COLLAPSE/`
 - `games/totalcollapse/index.html` -Total Collapse landing page (`/games/totalcollapse`), copy drawn from the game repo's `docs/game_design.md`. Styled to match the homepage (same tokens, nav, footer and sign-off logo)
 
 **Homepage layout (redesigned 2026-12-21, modeled on Supergiant/Klei style studio sites):**
 1. Sticky nav: lion mark cropped from the full logo via CSS background (`.mark`), serif wordmark, text links Games / Studio / Contact
-2. Hero: full-width cover art fading to the page color, with "Colony survival sim" and the Steam wordmark, the motto and an "Explore the game" link at the bottom
+2. Hero: full-width cover art fading to the page color, then a `.hero-bar` below it (not over the art, which would cover the campfire) with "Colony survival sim" and the Steam wordmark, the motto and an "Explore the game" link
 3. Statement: "An independent game development studio based in Massachusetts, building immersive worlds and meaningful gameplay experiences." plus a "Veteran-owned & operated" label
-4. Our Games (`#games`): one Supergiant style row per game (art crop, title, motto, description, Genre/Platform/Status list, links). The art crop is zoomed (`height: 140%`, bottom-anchored) to hide the baked-in title. King plans to swap this image for a muted trailer loop with a "Watch the trailer" link once a trailer exists
+4. Our Games (`#games`): one Supergiant style row per game (art crop, title, motto, description, Genre/Platform/Status list, links). The art crop uses the no-text cover, zoomed (`height: 135%`, bottom-anchored) and framed on the campfire group. King plans to swap this image for a muted trailer loop with a "Watch the trailer" link once a trailer exists
 5. Who we are (`#studio`): studio line plus three text-only values with gold top rules
 6. Contact (`#contact`): email as a serif link, then YouTube, TikTok and Instagram links with inline SVG logos (`.social-links`)
 7. Centered full logo (`.signoff`) above a minimal footer
